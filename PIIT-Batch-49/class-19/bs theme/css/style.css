@@ -1,0 +1,62 @@
+/*font-family: 'Lobster', cursive;
+font-family: 'Roboto', sans-serif;*/
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+}
+.navbar-brand img{
+	height: 70px;
+	width: 180px;
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: yellowgreen;
+}
+.nav-link{
+	color: #fff;
+}
+.nav-link:focus, .nav-link:hover {
+    color: yellowgreen;
+}
+.carousel-item img{
+	height: 540px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.section-title h2{
+	font-family: 'Lobster', cursive;
+}
+.section-title p{
+	max-width: 700px;
+	margin: 0 auto;
+}
+.section-padding{
+	padding: 100px 0;
+}
+.about-item{
+	border: 4px solid yellowgreen;
+	padding: 8px;
+}
+.about-item i{
+	font-size: 80px;
+	color: yellowgreen;
+}
+.about-meta h4{
+	font-family: 'Lobster', cursive;
+}
+.welcome-image img{
+	height: 450px;
+}
+.welcome-text h4{
+	letter-spacing: 10px;
+}
+.welcome-text h2{
+	font-family: 'Lobster', cursive;
+}

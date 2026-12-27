@@ -1,0 +1,24 @@
+Frontend=> HTML, CSS, JS, jQuery, Bootstrap
+Backend=> PHP, OOP, MySQL, MVC Laravel
+
+PHP=> Hypertext Pre-Processor/ Server Site Scripting Language/ 
+Procedural Programming
+OOP=> Object Oriented Programming
+MVC=> Model View Controller
+
+1. Specialist For Web Development
+2. Open Source & Free
+3. Easy to learn for easy syntax
+4. Ensure Security 
+5. Best Developer Community
+6. Switch to Laravel, Symphony, Codignigter
+
+1. PHP
+2. Apache
+3. MySQL
+
+Wamp=> Windows,Apache,MySQL,PHP  
+Mamap=> Mac,Apache,MySQL,PHP  
+Lamp=> Linux,Apache,MySQL,PHP  
+Xampp=> Cross,Apache,MySQL,PHP,Perl
+Laragon
